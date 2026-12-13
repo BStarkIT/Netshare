@@ -1,7 +1,9 @@
  ![Languge](https://github.com/BStarkIT/BStarkIT/blob/main/images/powershell.png?raw=true)
 # NetShare
 Simple network share maker
-
+![Build](https://img.shields.io/badge/build-Working-brightgreen)
+![Version](https://img.shields.io/badge/version-1.0-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
 This script creates a share on a local machine and maps it to a remote machine. 
 It is designed to be run on two machines to create a share between them.
 The first run will create the config file. Run on the second machine to add the second machine to the config file.
