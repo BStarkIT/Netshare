@@ -1,3 +1,4 @@
+ ![Languge](https://github.com/BStarkIT/BStarkIT/blob/main/images/powershell.png?raw=true)
 # NetShare
 Simple network share maker
 
@@ -9,7 +10,7 @@ The shares will be mapped as the Z drive on the other PC.
 
 I have included the PowerShell source file as well as the exe. you only need to run one version.
 
-# Instructions
+## Instructions
 Run the exe on PC 1
 This will make the folder C:\NetShare\ & Tempconfig.csv
 
